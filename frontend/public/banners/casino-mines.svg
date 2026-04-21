@@ -1,0 +1,14 @@
+<svg width="1600" height="560" viewBox="0 0 1600 560" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="c2" x1="0" y1="0" x2="1600" y2="560" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#27272A"/>
+      <stop offset="0.55" stop-color="#3F3F46"/>
+      <stop offset="1" stop-color="#0F172A"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="560" fill="url(#c2)"/>
+  <rect x="980" y="80" width="500" height="400" rx="34" fill="#A1A1AA" fill-opacity="0.18"/>
+  <text x="90" y="215" fill="#E5E7EB" font-family="Arial, sans-serif" font-size="40" font-weight="700">CASINO FEATURED</text>
+  <text x="90" y="295" fill="#F9FAFB" font-family="Arial, sans-serif" font-size="76" font-weight="900">MINES MASTER</text>
+  <text x="90" y="350" fill="#D4D4D8" font-family="Arial, sans-serif" font-size="30" font-weight="600">Tap safe tiles and lock your payout</text>
+</svg>

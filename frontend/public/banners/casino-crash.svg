@@ -1,0 +1,14 @@
+<svg width="1600" height="560" viewBox="0 0 1600 560" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="c1" x1="0" y1="0" x2="1600" y2="560" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1E293B"/>
+      <stop offset="0.5" stop-color="#0F172A"/>
+      <stop offset="1" stop-color="#14532D"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="560" fill="url(#c1)"/>
+  <circle cx="1250" cy="250" r="180" fill="#22C55E" fill-opacity="0.25"/>
+  <text x="90" y="215" fill="#E2E8F0" font-family="Arial, sans-serif" font-size="40" font-weight="700">CASINO FEATURED</text>
+  <text x="90" y="295" fill="#F8FAFC" font-family="Arial, sans-serif" font-size="76" font-weight="900">CRASH ARENA</text>
+  <text x="90" y="350" fill="#A7F3D0" font-family="Arial, sans-serif" font-size="30" font-weight="600">Ride the multiplier and cash out smart</text>
+</svg>

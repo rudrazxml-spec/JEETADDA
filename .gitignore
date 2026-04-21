@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+backend/venv/
+__pycache__/
+*.pyc
+
+# Environment
+.env
+.env.local
+.env*.local
+
+# Database
+*.sqlite3
+db.sqlite3
+
+# Build / cache
+.next/
+out/
+*.tsbuildinfo
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+requirements.md
+frontend/.nvmrc

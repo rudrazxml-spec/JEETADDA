@@ -1,0 +1,15 @@
+<svg width="1600" height="560" viewBox="0 0 1600 560" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g5" x1="0" y1="0" x2="1600" y2="560" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#3B0764"/>
+      <stop offset="0.52" stop-color="#7E22CE"/>
+      <stop offset="1" stop-color="#111827"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="560" fill="url(#g5)"/>
+  <circle cx="350" cy="140" r="160" fill="#E9D5FF" fill-opacity="0.18"/>
+  <circle cx="1450" cy="460" r="180" fill="#A855F7" fill-opacity="0.2"/>
+  <text x="90" y="210" fill="#F3E8FF" font-family="Arial, sans-serif" font-size="40" font-weight="700">MULTI-SPORT WEEKEND</text>
+  <text x="90" y="290" fill="#FAF5FF" font-family="Arial, sans-serif" font-size="74" font-weight="900">ONE HOME FOR EVERY MATCH</text>
+  <text x="90" y="350" fill="#E9D5FF" font-family="Arial, sans-serif" font-size="30" font-weight="600">Cricket, football, tennis, and basketball highlights</text>
+</svg>

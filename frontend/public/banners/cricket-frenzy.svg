@@ -1,0 +1,14 @@
+<svg width="1600" height="560" viewBox="0 0 1600 560" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g2" x1="0" y1="0" x2="1600" y2="560" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1E1B4B"/>
+      <stop offset="0.5" stop-color="#312E81"/>
+      <stop offset="1" stop-color="#0F172A"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="560" fill="url(#g2)"/>
+  <rect x="1020" y="90" width="470" height="380" rx="30" fill="#6366F1" fill-opacity="0.18"/>
+  <text x="90" y="210" fill="#E0E7FF" font-family="Arial, sans-serif" font-size="40" font-weight="700">CRICKET FRENZY</text>
+  <text x="90" y="290" fill="#EEF2FF" font-family="Arial, sans-serif" font-size="76" font-weight="900">BOUNDARIES + BIG MOMENTS</text>
+  <text x="90" y="350" fill="#C7D2FE" font-family="Arial, sans-serif" font-size="30" font-weight="600">T20 leagues, internationals, and classic rivalries</text>
+</svg>

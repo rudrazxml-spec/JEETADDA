@@ -1,0 +1,14 @@
+<svg width="1600" height="560" viewBox="0 0 1600 560" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g4" x1="0" y1="0" x2="1600" y2="560" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#172554"/>
+      <stop offset="0.55" stop-color="#1D4ED8"/>
+      <stop offset="1" stop-color="#0B1324"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="560" fill="url(#g4)"/>
+  <rect x="70" y="85" width="480" height="390" rx="32" fill="#93C5FD" fill-opacity="0.18"/>
+  <text x="620" y="210" fill="#DBEAFE" font-family="Arial, sans-serif" font-size="40" font-weight="700">KABADDI CUP</text>
+  <text x="620" y="290" fill="#EFF6FF" font-family="Arial, sans-serif" font-size="76" font-weight="900">RAID. HOLD. WIN.</text>
+  <text x="620" y="350" fill="#BFDBFE" font-family="Arial, sans-serif" font-size="30" font-weight="600">Fast raids and clutch finishes in prime time</text>
+</svg>
